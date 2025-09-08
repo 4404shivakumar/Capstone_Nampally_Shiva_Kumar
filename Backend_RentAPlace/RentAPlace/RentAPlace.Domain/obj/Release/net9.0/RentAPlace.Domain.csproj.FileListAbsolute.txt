@@ -1,0 +1,11 @@
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\bin\Release\net9.0\RentAPlace.Domain.deps.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\bin\Release\net9.0\RentAPlace.Domain.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\bin\Release\net9.0\RentAPlace.Domain.pdb
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\RentAPlace.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\RentAPlace.Domain.AssemblyInfoInputs.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\RentAPlace.Domain.AssemblyInfo.cs
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\RentAPlace.Domain.csproj.CoreCompileInputs.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\RentAPlace.Domain.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\refint\RentAPlace.Domain.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\RentAPlace.Domain.pdb
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.Domain\obj\Release\net9.0\ref\RentAPlace.Domain.dll

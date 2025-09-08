@@ -1,0 +1,73 @@
+<h2>{{ isEdit ? 'Edit' : 'New' }} Property</h2>
+
+<form #f="ngForm" (ngSubmit)="save()" class="form" novalidate>
+  <label class="form-label" for="property-form-title-1">Title</label>
+  <input
+    class="form-control"
+    id="property-form-title-1"
+    name="title"
+    ngModel
+    type="text"
+    placeholder="Enter Title"
+    aria-label="Title"
+    required>
+
+  <label class="form-label" for="property-form-location-2">Location</label>
+  <input
+    class="form-control"
+    id="property-form-location-2"
+    name="location"
+    ngModel
+    type="text"
+    placeholder="Enter Location"
+    aria-label="Location"
+    required>
+
+  <label class="form-label" for="property-form-select-1">Type</label>
+  <select
+    class="form-select"
+    id="property-form-select-1"
+    name="type"
+    ngModel
+    aria-label="Type"
+    required>
+    <option value="apartment">apartment</option>
+    <option value="villa">villa</option>
+    <option value="flat">flat</option>
+  </select>
+
+  <label class="form-label" for="property-form-features-3">Features</label>
+  <input
+    class="form-control"
+    id="property-form-features-3"
+    name="features"
+    ngModel
+    type="text"
+    placeholder="Enter Features"
+    aria-label="Features">
+
+  <label class="form-label" for="property-form-ta-description-1">Description</label>
+  <textarea
+    class="form-control"
+    id="property-form-ta-description-1"
+    name="description"
+    ngModel
+    placeholder="Enter Description"
+    aria-label="Description"></textarea>
+
+  <label class="form-label" for="property-form-pricepernight-4">Price per night</label>
+  <input
+    class="form-control"
+    id="property-form-pricepernight-4"
+    name="pricePerNight"
+    ngModel
+    type="number"
+    min="0"
+    placeholder="Enter Price per night"
+    aria-label="Price per night"
+    required>
+
+  <button [disabled]="f.invalid">Save</button>
+</form>
+
+<app-image-upload *ngIf="isEdit" [propertyId]="id!"></app-image-upload>

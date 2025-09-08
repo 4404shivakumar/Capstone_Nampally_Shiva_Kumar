@@ -1,0 +1,29 @@
+
+    <h3>Inbox</h3>
+
+    <div class="d-flex gap-2 mb-2">
+      <button class="btn btn-sm btn-outline-secondary" (click)="refresh()">Refresh</button>
+      <a class="btn btn-sm btn-primary" routerLink="/messages">Compose</a>
+    </div>
+
+    <div *ngIf="err" class="alert alert-danger py-2 px-3">{{ err }}</div>
+    <div *ngIf="!items.length && !err" class="alert alert-info">No messages.</div>
+
+    <table *ngIf="items.length" class="table table-hover align-middle">
+      <thead>
+        <tr><th>From (UserId)</th><th>Property</th><th>Message</th><th>Sent</th><th class="text-end">Actions</th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let m of items; trackBy: trackById">
+          <td>{{ m.senderId }}</td>
+          <td>#{{ m.propertyId }}</td>
+          <td>{{ m.content }}</td>
+          <td>{{ m.sentAt | date:'short' }}</td>
+          <td class="text-end">
+            <button class="btn btn-sm btn-outline-primary"
+                    (click)="reply(m.senderId, m.propertyId)">Reply</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  

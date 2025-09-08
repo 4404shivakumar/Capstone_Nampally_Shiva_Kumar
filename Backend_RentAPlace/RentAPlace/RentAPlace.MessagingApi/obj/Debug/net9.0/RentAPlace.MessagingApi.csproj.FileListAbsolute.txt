@@ -1,0 +1,261 @@
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.csproj.AssemblyReference.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.AssemblyInfoInputs.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.AssemblyInfo.cs
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.csproj.CoreCompileInputs.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.MvcApplicationPartsAssemblyInfo.cs
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.MvcApplicationPartsAssemblyInfo.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\appsettings.Development.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\appsettings.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.staticwebassets.endpoints.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.exe
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.deps.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.runtimeconfig.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.pdb
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Azure.Core.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Azure.Identity.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.Design.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.Design.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.ClientModel.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Memory.Data.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Runtime.Caching.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Security.Permissions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.Domain.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.Domain.pdb
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\scopedcss\bundle\RentAPlace.MessagingApi.styles.css
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.development.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPla.D5A483EA.Up2Date
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\refint\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.pdb
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.genruntimeconfig.cache
+E:\Capstone-Wipro-Nga\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\ref\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\appsettings.Development.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.staticwebassets.endpoints.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\appsettings.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.exe
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.deps.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.runtimeconfig.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.pdb
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Azure.Core.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Azure.Identity.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.Design.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.Design.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.ClientModel.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Memory.Data.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Runtime.Caching.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Security.Permissions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.Domain.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.Domain.pdb
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.csproj.AssemblyReference.cache
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.AssemblyInfoInputs.cache
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.AssemblyInfo.cs
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.csproj.CoreCompileInputs.cache
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.MvcApplicationPartsAssemblyInfo.cs
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.MvcApplicationPartsAssemblyInfo.cache
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\scopedcss\bundle\RentAPlace.MessagingApi.styles.css
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.development.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPla.D5A483EA.Up2Date
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\refint\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.pdb
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.genruntimeconfig.cache
+E:\Capstone-Wipro-Nga\RentAPlace Backend\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\ref\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\appsettings.Development.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\appsettings.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.staticwebassets.endpoints.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.exe
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.deps.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.runtimeconfig.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.MessagingApi.pdb
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Azure.Core.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Azure.Identity.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.Design.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.Design.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.ClientModel.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Memory.Data.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Runtime.Caching.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Security.Permissions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.Domain.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\bin\Debug\net9.0\RentAPlace.Domain.pdb
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.csproj.AssemblyReference.cache
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.AssemblyInfoInputs.cache
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.AssemblyInfo.cs
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.csproj.CoreCompileInputs.cache
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.MvcApplicationPartsAssemblyInfo.cs
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.MvcApplicationPartsAssemblyInfo.cache
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\scopedcss\bundle\RentAPlace.MessagingApi.styles.css
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.development.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPla.D5A483EA.Up2Date
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\refint\RentAPlace.MessagingApi.dll
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.pdb
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\RentAPlace.MessagingApi.genruntimeconfig.cache
+E:\Capstone-Wipro-Nga\Backend_RentAPlace\RentAPlace\RentAPlace.MessagingApi\obj\Debug\net9.0\ref\RentAPlace.MessagingApi.dll

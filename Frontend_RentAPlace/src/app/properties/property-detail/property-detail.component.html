@@ -1,0 +1,116 @@
+<ng-container *ngIf="p">
+  <h2 class="mb-1">{{ p.title }}</h2>
+  <div class="text-muted mb-3">
+    {{ p.location }} • {{ p.type }} • ₹{{ p.pricePerNight }}/night
+  </div>
+
+  <!-- Gallery -->
+  <div *ngIf="images.length" class="mb-3">
+    <img
+      class="hero"
+      [src]="images[heroIndex]"
+      alt="{{ (p.title || 'Property') + ' photo ' + (heroIndex + 1) }}"
+      (error)="onImgErr($event)" />
+    <div class="thumbs d-flex flex-wrap gap-2 mt-2" *ngIf="images.length > 1">
+      <img *ngFor="let img of images; let i = index"
+           [src]="img"
+           alt="Thumbnail {{ i + 1 }}"
+           (click)="heroIndex = i"
+           [class.active]="i === heroIndex"
+           (error)="onImgErr($event)">
+    </div>
+  </div>
+
+  <!-- Book (Renter only) -->
+  <section class="card mb-3" *ngIf="isRenter">
+    <div class="card-header fw-semibold">Book</div>
+    <div class="card-body">
+      <!-- Pass the form to TS -->
+      <form #bookForm="ngForm" (ngSubmit)="bookProperty(bookForm)" class="row g-2" novalidate>
+        <div class="col-md-4">
+          <label class="form-label" for="property-detail-checkin-1">Check in</label>
+          <input
+            id="property-detail-checkin-1"
+            type="date"
+            class="form-control"
+            name="checkIn"
+            ngModel
+            required>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label" for="property-detail-checkout-2">Check out</label>
+          <input
+            id="property-detail-checkout-2"
+            type="date"
+            class="form-control"
+            name="checkOut"
+            ngModel
+            required>
+        </div>
+        <div class="col-md-2">
+          <label class="form-label" for="property-detail-guests-3">Guests</label>
+          <input
+            id="property-detail-guests-3"
+            type="number"
+            min="1"
+            class="form-control"
+            name="guests"
+            ngModel
+            required>
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+          <button type="submit" class="btn btn-primary w-100" [disabled]="!bookForm.valid || loading">
+            Reserve
+          </button>
+        </div>
+      </form>
+
+      <div class="text-success mt-2" *ngIf="bookedId != null">
+        Reservation created (id={{ bookedId }})
+      </div>
+      <div class="text-danger mt-2" *ngIf="err">{{ err }}</div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="card">
+    <div class="card-header fw-semibold">Reviews</div>
+    <div class="card-body">
+      <article class="mb-2" *ngFor="let r of reviews">
+        <b>★ {{ r.rating }}</b>
+        <span class="text-muted ms-1">{{ r.comment }}</span>
+      </article>
+
+      <!-- Pass review form too -->
+      <form #revForm="ngForm" (ngSubmit)="addReview(revForm)" *ngIf="isRenter" novalidate>
+        <div class="row g-2">
+          <div class="col-md-2">
+            <label class="form-label" for="property-detail-rating-4">Rating</label>
+            <input
+              id="property-detail-rating-4"
+              type="number"
+              min="1"
+              max="5"
+              class="form-control"
+              name="rating"
+              ngModel
+              required>
+          </div>
+          <div class="col-md-8">
+            <label class="form-label" for="property-detail-comment-5">Comment</label>
+            <input
+              id="property-detail-comment-5"
+              type="text"
+              class="form-control"
+              name="comment"
+              ngModel
+              placeholder="Enter Comment">
+          </div>
+          <div class="col-md-2 d-flex align-items-end">
+            <button class="btn btn-outline-primary" [disabled]="!revForm.valid || loading">Add review</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</ng-container>

@@ -1,0 +1,237 @@
+<div class="owner-props container py-3">
+
+  <!-- Header / Filter toggle -->
+  <div class="d-flex align-items-center mb-3">
+    <h3 class="mb-0">Manage Properties</h3>
+    <div class="ms-auto btn-group seg">
+      <button
+        class="btn btn-sm"
+        (click)="applyFilter(false)"
+        [class.active]="!showAll"
+        [attr.aria-pressed]="!showAll">
+        Only mine
+      </button>
+      <button
+        class="btn btn-sm"
+        (click)="applyFilter(true)"
+        [class.active]="showAll"
+        [attr.aria-pressed]="showAll">
+        All
+      </button>
+    </div>
+  </div>
+
+  <!-- Alerts -->
+  <div *ngIf="msg" class="alert alert-success py-2 mb-2">{{ msg }}</div>
+  <div *ngIf="err" class="alert alert-danger py-2 mb-2">{{ err }}</div>
+
+  <!-- Create -->
+  <div class="card air-card mb-3">
+    <div class="card-header fw-semibold">Add property</div>
+    <div class="card-body">
+      <form class="row g-3 air-form" [formGroup]="createF" (ngSubmit)="create()" novalidate>
+        <div class="col-md-6">
+          <label class="form-label with-ico" for="owner-properties-title-1">Title</label>
+          <input
+            class="form-control"
+            id="owner-properties-title-1"
+            formControlName="title"
+            type="text"
+            placeholder="Enter Title"
+            aria-label="Title">
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label with-ico" for="owner-properties-location-2">Location</label>
+          <input
+            class="form-control"
+            id="owner-properties-location-2"
+            formControlName="location"
+            type="text"
+            placeholder="Enter Location"
+            aria-label="Location">
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label with-ico" for="owner-properties-type-1">Type</label>
+          <select
+            class="form-select"
+            id="owner-properties-type-1"
+            formControlName="type"
+            aria-label="Type">
+            <option *ngFor="let t of TYPES" [value]="t">{{ t | titlecase }}</option>
+          </select>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label with-ico" for="owner-properties-description-3">Description</label>
+          <input
+            class="form-control"
+            id="owner-properties-description-3"
+            formControlName="description"
+            type="text"
+            placeholder="Enter Description"
+            aria-label="Description">
+        </div>
+
+        <div class="col-12">
+          <label class="form-label with-ico" for="owner-properties-features-4">Features</label>
+          <input
+            class="form-control"
+            id="owner-properties-features-4"
+            formControlName="features"
+            type="text"
+            placeholder="Comma separated"
+            aria-label="Features">
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label with-ico" for="owner-properties-pricepernight-5">Price / night</label>
+          <input
+            class="form-control"
+            id="owner-properties-pricepernight-5"
+            formControlName="pricePerNight"
+            type="number"
+            min="0"
+            placeholder="Enter Price per night"
+            aria-label="Price per night">
+        </div>
+
+        <div class="col-12">
+          <button class="btn btn-success" type="submit" [disabled]="createF.invalid || loading">Create</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- List -->
+  <div class="card air-card">
+    <div class="card-header fw-semibold">{{ showAll ? 'All properties' : 'Your properties' }}</div>
+    <div class="card-body p-0">
+      <div *ngIf="loading" class="p-3">Loading…</div>
+      <div *ngIf="!loading && !items.length" class="p-3 text-muted">
+        {{ showAll ? 'No properties found.' : 'You don’t own any properties yet. Create one above.' }}
+      </div>
+
+      <div class="table-responsive" *ngIf="!loading && items.length">
+        <table class="table air-table table-hover align-middle mb-0">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Location</th>
+              <th>Type</th>
+              <th>Price</th>
+              <th>Owner</th>
+              <th>Images</th>
+              <th class="text-end">Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <ng-container *ngFor="let p of items; trackBy: trackById">
+              <tr *ngIf="uForms[p.id]" [formGroup]="uForms[p.id]">
+                <td>
+                  <input
+                    class="form-control form-control-sm"
+                    formControlName="title"
+                    [readonly]="!isMine(p)"
+                    placeholder="Enter Title"
+                    [attr.id]="'owner-properties-title-' + p.id"
+                    aria-label="Title">
+                </td>
+
+                <td>
+                  <input
+                    class="form-control form-control-sm"
+                    formControlName="location"
+                    [readonly]="!isMine(p)"
+                    placeholder="Enter Location"
+                    [attr.id]="'owner-properties-location-' + p.id"
+                    aria-label="Location">
+                </td>
+
+                <td>
+                  <select
+                    class="form-select form-select-sm"
+                    formControlName="type"
+                    [disabled]="!isMine(p)"
+                    [attr.id]="'owner-properties-type-' + p.id"
+                    aria-label="Type">
+                    <option *ngFor="let t of TYPES" [value]="t">{{ t | titlecase }}</option>
+                  </select>
+                </td>
+
+                <td>
+                  <input
+                    type="number"
+                    min="0"
+                    class="form-control form-control-sm"
+                    formControlName="pricePerNight"
+                    [readonly]="!isMine(p)"
+                    placeholder="Enter Price per night"
+                    [attr.id]="'owner-properties-pricepernight-' + p.id"
+                    aria-label="Price per night">
+                </td>
+
+                <td>
+                  <span class="badge" [ngClass]="isMine(p) ? 'bg-success' : 'bg-secondary'">
+                    {{ isMine(p) ? 'You (#' + me + ')' : '#' + (p.ownerId ?? '-') }}
+                  </span>
+                </td>
+
+                <!-- Images -->
+                <td class="images-cell">
+                  <div class="thumbs-wrap d-flex flex-wrap align-items-start">
+                    <!-- Thumbs -->
+                    <div *ngFor="let img of imagesByProp[p.id] || []; let i = index" class="thumb">
+                      <img
+                        class="img thumb-img"
+                        title="img"
+                        [src]="img"
+                        [alt]="(p.title || 'Property') + ' photo ' + (i + 1)"
+                        [title]="(p.title || 'Property') + ' photo ' + (i + 1)"
+                        [style.cursor]="isMine(p) ? 'pointer' : 'default'"
+                        (click)="isMine(p) && deleteImage(p.id, img)"
+                        (error)="onImgErr($event)">
+                      <button
+                        type="button"
+                        class="thumb-del btn btn-sm btn-light"
+                        title="Delete image"
+                        aria-label="Delete image"
+                        (click)="deleteImage(p.id, img)"
+                        [disabled]="!isMine(p)">
+                        ×
+                      </button>
+                    </div>
+
+                    <!-- Uploader -->
+                    <div class="uploader flex-grow-1">
+                      <label class="form-label mb-1" [attr.for]="'owner-properties-upload-' + p.id">Upload images</label>
+                      <input
+                        type="file"
+                        multiple
+                        class="form-control form-control-sm file-input"
+                        (change)="upload($event, p.id)"
+                        [disabled]="!isMine(p)"
+                        [attr.id]="'owner-properties-upload-' + p.id"
+                        aria-label="Upload images">
+                      <div class="small mt-1">
+                        <a href="#" (click)="$event.preventDefault(); refreshImages(p.id, true)">refresh</a>
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="text-end">
+                  <div class="btn-group">
+                    <button class="btn btn-sm btn-primary" (click)="save(p.id)" [disabled]="!isMine(p)">Save</button>
+                    <button class="btn btn-sm btn-outline-danger" (click)="remove(p.id)" [disabled]="!isMine(p)">Delete</button>
+                  </div>
+                </td>
+              </tr>
+            </ng-container>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

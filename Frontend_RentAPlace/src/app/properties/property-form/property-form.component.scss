@@ -1,0 +1,142 @@
+
+:host {
+  display: block;
+  padding-block: 12px;
+  color: #111827; 
+}
+
+/* Title */
+h2 {
+  font-weight: 800;
+  letter-spacing: .2px;
+  margin-bottom: 14px;
+}
+
+/* Card-like form container */
+form.form {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  padding: 18px 18px 20px;
+  box-shadow: 0 2px 14px rgba(0,0,0,.06);
+}
+
+
+form.form > * + * { margin-top: 10px; }
+
+/* Labels */
+.form-label {
+  font-weight: 700;
+  color: #374151; 
+  margin-bottom: 4px;
+  position: relative;
+  padding-left: 28px; 
+}
+
+/* Inputs & selects */
+.form-control,
+.form-select,
+textarea.form-control {
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db; /* gray-300 */
+  box-shadow: none;
+  transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+textarea.form-control {
+  min-height: 120px;
+  padding-top: 10px;
+  resize: vertical;
+}
+.form-control:focus,
+.form-select:focus,
+textarea.form-control:focus {
+  border-color: #111827; /* gray-900 */
+  box-shadow: 0 0 0 3px rgba(17,24,39,.10);
+  outline: none;
+}
+
+/* ===== Label icons ===== */
+label[for="property-form-title-1"]::before,
+label[for="property-form-location-2"]::before,
+label[for="property-form-select-1"]::before,
+label[for="property-form-features-3"]::before,
+label[for="property-form-ta-description-1"]::before,
+label[for="property-form-pricepernight-4"]::before {
+  content: "";
+  position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 18px; height: 18px; opacity: .95;
+}
+
+/* Title (home) */
+label[for="property-form-title-1"]::before {
+  background: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23374151'><path d='M12 3l9 8h-3v10H6V11H3l9-8z'/></svg>") no-repeat center / 18px 18px;
+}
+/* Location (pin) */
+label[for="property-form-location-2"]::before {
+  background: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236b7280'><path d='M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z'/></svg>") no-repeat center / 18px 18px;
+}
+/* Type (tag) */
+label[for="property-form-select-1"]::before {
+  background: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23374151'><path d='M3 12l7.29 7.29a1 1 0 001.41 0L21 10.99V3H13l-8 9zM7 8a2 2 0 110-4 2 2 0 010 4z'/></svg>") no-repeat center / 18px 18px;
+}
+/* Features (sparkles) */
+label[for="property-form-features-3"]::before {
+  background: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23a855f7'><path d='M5 11l2-5 2 5 5 2-5 2-2 5-2-5-5-2 5-2zm11-9l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3zm2 12l.7 2.1 2.3.9-2.3.9L18 20l-.7-2.1-2.3-.9 2.3-.9.7-2.1z'/></svg>") no-repeat center / 18px 18px;
+}
+/* Description (text bubble) */
+label[for="property-form-ta-description-1"]::before {
+  background: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23374151'><path d='M4 4h16v12H7l-3 3V4zm3 5h10v2H7V9zm0-3h12v2H7V6zm0 6h6v2H7v-2z'/></svg>") no-repeat center / 18px 18px;
+}
+/* Price (₹) */
+label[for="property-form-pricepernight-4"]::before {
+  background: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ef4444'><path d='M7 6h8a3 3 0 010 6H9.5l6.5 6h-3L7 11v-2h8a1 1 0 000-2H7V6z'/></svg>") no-repeat center / 18px 18px;
+}
+
+/* Save button */
+button {
+  margin-top: 12px;
+  align-self: flex-start;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-weight: 800;
+  color: #fff;
+  background: #ff385c;
+  border: 1px solid #ff385c;
+  box-shadow: 0 2px 12px rgba(255,56,92,.22);
+  transition: transform .08s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+}
+button:hover {
+  background: #e11d48;
+  border-color: #e11d48;
+  box-shadow: 0 10px 24px rgba(255,56,92,.25);
+}
+button:active { transform: translateY(1px); }
+button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+app-image-upload {
+  display: block;
+  max-width: 760px;
+  margin: 16px auto 0;
+  padding-top: 12px;
+  border-top: 1px dashed #e5e7eb;
+}
+
+/* Mobile tweaks */
+@media (max-width: 575.98px) {
+  form.form { padding: 16px; }
+  .form-control, .form-select, textarea.form-control { height: 44px; }
+}

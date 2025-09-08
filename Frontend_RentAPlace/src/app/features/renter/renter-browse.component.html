@@ -1,0 +1,151 @@
+<h2 class="page-title">Browse & Book</h2>
+
+<!-- Search -->
+<section class="browse-search">
+  <div class="card air-shell">
+    <div class="card-body">
+      <form [formGroup]="search" (ngSubmit)="doSearch()" class="air-search" novalidate>
+        <div class="field">
+          <label class="form-label" for="renter-browse-location-1">Location</label>
+          <input
+            id="renter-browse-location-1"
+            class="form-control"
+            type="text"
+            formControlName="location"
+            placeholder="e.g., Mumbai, Goa"
+            aria-label="Location">
+        </div>
+
+        <div class="field">
+          <label class="form-label" for="renter-browse-type-1">Type</label>
+          <select
+            id="renter-browse-type-1"
+            class="form-select"
+            formControlName="type"
+            aria-label="Type">
+            <option value="">Any</option>
+            <option value="apartment">Apartment</option>
+            <option value="house">House</option>
+            <option value="villa">Villa</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="form-label" for="renter-browse-sort-1">Sort</label>
+          <select
+            id="renter-browse-sort-1"
+            class="form-select"
+            formControlName="sortBy"
+            (change)="resort()"
+            aria-label="Sort by">
+            <option value="relevance">Relevance</option>
+            <option value="topRated">Top rated</option>
+            <option value="priceLow">Price (low→high)</option>
+            <option value="priceHigh">Price (high→low)</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Search</button>
+          <button class="btn btn-link clear" type="button" (click)="reset()">Clear filters</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Top picks -->
+<section *ngIf="topPicks.length" class="top-picks">
+  <h5 class="mb-2">Top picks (by reviews)</h5>
+  <div class="row row-cols-1 row-cols-md-3 g-3">
+    <div class="col" *ngFor="let p of topPicks">
+      <div class="card air-card h-100">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <h6 class="card-title mb-1">{{ p.title }}</h6>
+            <span class="badge bg-success">★ {{ avg[p.id] | number:'1.1-1' }}</span>
+          </div>
+          <div class="text-muted small">{{ p.location }} • {{ p.type | titlecase }}</div>
+          <div *ngIf="p.pricePerNight" class="fw-semibold mt-1">₹ {{ p.pricePerNight | number }}/night</div>
+          <a class="btn btn-sm btn-outline-primary mt-2" [routerLink]="['/properties', p.id]">Book / details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- All results -->
+<section class="results">
+  <div *ngIf="loading" class="text-center py-5">Loading…</div>
+  <div *ngIf="!loading && !properties.length" class="alert alert-info">No properties found.</div>
+
+  <div class="row row-cols-1 row-cols-md-2 g-3" *ngIf="!loading && properties.length">
+    <div class="col" *ngFor="let p of properties; trackBy: trackById">
+      <div class="card air-card h-100">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <h5 class="card-title mb-1">{{ p.title }}</h5>
+            <span *ngIf="avg[p.id] !== undefined" class="badge bg-secondary">
+              ★ {{ avg[p.id] | number:'1.1-1' }}
+            </span>
+          </div>
+          <div class="text-muted small mb-2">{{ p.location }} • {{ p.type | titlecase }}</div>
+          <p class="card-text" *ngIf="p.description">{{ p.description }}</p>
+          <div *ngIf="p.pricePerNight" class="fw-semibold">₹ {{ p.pricePerNight | number }} / night</div>
+
+          <div class="mt-2 d-flex gap-2">
+            <a class="btn btn-sm btn-outline-primary" [routerLink]="['/properties', p.id]">Book / details</a>
+            <button
+              class="btn btn-sm btn-outline-secondary"
+              *ngIf="p.ownerId"
+              (click)="messageOwner(p.ownerId!, p.id)">
+              Message owner
+            </button>
+          </div>
+        </div>
+
+        <!-- Reviews (preview) -->
+        <ul class="list-group list-group-flush" *ngIf="reviews[p.id]?.length">
+          <li class="list-group-item" *ngFor="let r of reviews[p.id] | slice:0:2">
+            <div class="d-flex justify-content-between">
+              <strong>★ {{ r.rating }}/5</strong>
+              <small class="text-muted">{{ $any(r).userName || $any(r).user?.fullName || 'Guest' }}</small>
+            </div>
+            <div class="small mt-1">{{ r.comment }}</div>
+          </li>
+        </ul>
+
+        <div class="card-footer">
+          <form [formGroup]="revForms[p.id]" (ngSubmit)="addReview(p.id)" class="row g-2 align-items-end" novalidate>
+            <div class="col-auto">
+              <label class="form-label mb-0 small" [for]="'renter-rate-'+p.id">Rate</label>
+              <input
+                [id]="'renter-rate-'+p.id"
+                type="number"
+                class="form-control form-control-sm"
+                min="1" max="5"
+                formControlName="rating"
+                placeholder="1–5"
+                aria-label="Rating">
+            </div>
+            <div class="col">
+              <label class="form-label mb-0 small" [for]="'renter-comment-'+p.id">Comment</label>
+              <input
+                [id]="'renter-comment-'+p.id"
+                class="form-control form-control-sm"
+                type="text"
+                formControlName="comment"
+                placeholder="Your comment"
+                aria-label="Comment">
+            </div>
+            <div class="col-auto">
+              <button class="btn btn-sm btn-secondary" [disabled]="revForms[p.id].invalid">Post</button>
+            </div>
+          </form>
+          <div class="text-success small mt-1" *ngIf="revOk[p.id]">Thanks for your review!</div>
+          <div class="text-danger small mt-1" *ngIf="revErr[p.id]">{{ revErr[p.id] }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

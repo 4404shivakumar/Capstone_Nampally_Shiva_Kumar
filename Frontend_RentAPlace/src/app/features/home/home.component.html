@@ -1,0 +1,82 @@
+<div class="home">
+
+  <!-- Top: Login / Register -->
+  <section class="home-hero">
+    <div class="container text-center">
+      <div class="auth-cta">
+        <a class="btn btn-primary btn-lg" routerLink="/login">Login</a>
+        <span class="or">or</span>
+        <a class="btn btn-outline-secondary btn-lg" routerLink="/register">Create account</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Middle: Search (same reactive form) -->
+  <section class="home-search">
+    <div class="container">
+      <form class="row g-2 align-items-end air-search" [formGroup]="searchF" (ngSubmit)="applyFilter()" novalidate>
+        <div class="col-md-5">
+          <label class="form-label" for="home-location-1">Location</label>
+          <input class="form-control" id="home-location-1" formControlName="location" type="text" placeholder="Anywhere" aria-label="Location">
+        </div>
+        <div class="col-md-3">
+          <label class="form-label" for="home-select-1">Type</label>
+          <select class="form-select" id="home-select-1" formControlName="type" aria-label="Type">
+            <option value="">Any</option>
+            <option value="apartment">Apartment</option>
+            <option value="house">House</option>
+            <option value="villa">Villa</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label" for="home-select-2">Sort</label>
+          <select class="form-select" id="home-select-2" formControlName="sortBy" aria-label="Sort by">
+            <option value="relevance">Relevance</option>
+            <option value="topRated">Top rated</option>
+            <option value="priceLow">Price (low→high)</option>
+            <option value="priceHigh">Price (high→low)</option>
+          </select>
+        </div>
+        <div class="col-md-1">
+          <button type="submit" class="btn btn-primary w-100">Search</button>
+        </div>
+      </form>
+      <div style="margin: 20px; border: 0px; text-align: end;">
+    <button class="btn btn-light" (click)="clearFilters()">Clear filter</button>
+  </div>
+      <div *ngIf="err" class="alert alert-danger mt-2">{{ err }}</div>
+    </div>
+    
+  </section>
+
+  <!-- Bottom: Properties -->
+  <section class="home-results">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 g-3">
+        <div class="col" *ngFor="let p of items">
+          <div class="card h-100 air-card fade-in prop-card">
+            <a style="text-decoration: none;" [routerLink]="['/properties', p.id]">
+            <div class="card-body p-0">
+              <div class="prop-split">
+                <div class="prop-info">
+                  <h5 class="card-title">
+                    <a [routerLink]="['/properties', p.id]">{{ p.title }}</a>
+                  </h5>
+                  <div class="text-muted small mb-2">
+                    {{ p.location }} • {{ p.type }} • ₹{{ p.pricePerNight }}/night
+                  </div>
+                  <p class="card-text" *ngIf="p.description">{{ p.description }}</p>
+                  <div class="small text-muted" *ngIf="rating[p.id]">★ {{ rating[p.id]!.toFixed(1) }}</div>
+                </div>
+              </div>
+            </div>
+            </a>
+            <div class="card-footer bg-transparent">
+              <small class="text-muted">Login to book or manage</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

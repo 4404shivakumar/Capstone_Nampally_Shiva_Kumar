@@ -1,0 +1,59 @@
+
+    <div class="container py-3">
+      <h3 class="mb-3">Reservations (for my properties)</h3>
+
+      <div *ngIf="!items.length" class="alert alert-info">No reservations.</div>
+
+      <div class="table-responsive" *ngIf="items.length">
+        <table class="table table-striped align-middle">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Property</th>
+              <th>Period</th>
+              <th>Status</th>
+              <th class="text-end">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let r of items; trackBy: trackById">
+              <td>{{ r.id }}</td>
+
+              <td>
+                <a [routerLink]="['/properties', r.propertyId]">#{{ r.propertyId }}</a>
+              </td>
+
+              <td>
+                {{ r.checkIn  | date:'mediumDate' }} →
+                {{ r.checkOut | date:'mediumDate' }}
+              </td>
+
+              <td>
+  <span class="badge"
+        [ngClass]="statusClass(r.status)">
+    {{ r.status }}
+  </span>
+</td>
+              <td class="text-end">
+                <div class="btn-group">
+                  <button class="btn btn-sm btn-success"
+                          (click)="confirm(r, true)"
+                          [disabled]="r.status === 'Approved'">
+                    Approve
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger"
+                          (click)="confirm(r, false)"
+                          [disabled]="r.status === 'Rejected'">
+                    Reject
+                  </button>
+                  <button class="btn btn-sm btn-outline-secondary"
+                          (click)="messageRenter(r.userId)">
+                    Message renter
+                  </button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>

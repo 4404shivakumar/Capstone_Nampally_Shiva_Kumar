@@ -1,0 +1,89 @@
+
+:host {
+  display: block;
+  padding: 16px 0 32px;
+  background: transparent;
+}
+
+/* Title */
+h4 {
+  margin: 8px auto 16px;
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: #111827; /* gray-900 */
+}
+
+/* Card-like form */
+form.vstack.gap-2 {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.04);
+  gap: 12px !important; /* keep spacing consistent */
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #374151; /* gray-700 */
+}
+
+/* Inputs */
+.form-control {
+  height: 44px;
+  border-radius: 10px;
+  border-color: #d1d5db; /* gray-300 */
+  background-color: #fff;
+  transition: border-color .15s ease, box-shadow .15s ease;
+  box-shadow: none;
+}
+.form-control:focus {
+  border-color: #111827; /* gray-900 */
+  box-shadow: 0 0 0 3px rgba(17,24,39,.10);
+}
+.form-control::placeholder {
+  color: #9ca3af; /* gray-400 */
+  opacity: 1;
+}
+
+/* Primary button (override Bootstrap’s .btn-primary) */
+.btn-primary {
+  border-radius: 999px;
+  min-height: 44px;
+  font-weight: 700;
+  color: #fff;
+  background: #ff385c;          /* brand-ish */
+  border: 1px solid #ff385c;
+  box-shadow: 0 2px 10px rgba(255,56,92,.22);
+  transition: transform .08s, box-shadow .2s, background .2s, border-color .2s;
+}
+.btn-primary:hover {
+  background: #e11d48;
+  border-color: #e11d48;
+  box-shadow: 0 8px 20px rgba(255,56,92,.25);
+}
+.btn-primary:active { transform: translateY(1px); }
+.btn-primary:disabled { opacity: .65; cursor: not-allowed; box-shadow: none; }
+
+/* Alert */
+.alert {
+  border-radius: 10px;
+  margin-bottom: 0;
+  animation: fadeIn .25s ease-in both;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(3px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+  form.vstack.gap-2 { padding: 12px; }
+  h4 { font-size: 24px; }
+}

@@ -1,0 +1,75 @@
+<nav class="navbar navbar-expand-lg air-navbar navbar-light bg-white">
+  <div class="container align-items-center">
+
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/" (click)="closeNav()">
+      <img src="/assets/rentAPlaceLogo.png" class="RentAPlaceLogo me-2" alt="RentAPlace logo" />
+      <span class="fw-bold">Rent A Place</span>
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      (click)="toggleNav()"
+      [attr.aria-expanded]="navOpen"
+      aria-controls="navMain"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav (bind .show to our boolean) -->
+    <div id="navMain" class="collapse navbar-collapse" [class.show]="navOpen">
+      <!-- Left links -->
+      <ul class="navbar-nav me-auto air-left">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" (click)="closeNav()">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="dashboardLink" (click)="closeNav()">Dashboard</a>
+        </li>
+
+        <li *ngIf="isLoggedIn()" class="nav-item dropdown">
+
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Messages</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" routerLink="/messages" (click)="closeNav()">Compose</a></li>
+            <li><a class="dropdown-item" routerLink="/messages/inbox" (click)="closeNav()">Inbox</a></li>
+            <li><a class="dropdown-item" routerLink="/messages/sent" (click)="closeNav()">Sent</a></li>
+          </ul>
+        </li>
+
+        <li *ngIf="isLoggedIn() && role() === 'Admin'" class="nav-item">
+          <a class="nav-link" routerLink="/admin" (click)="closeNav()">Admin</a>
+        </li>
+      </ul>
+
+      <!-- Right auth / user -->
+      <ul class="navbar-nav ms-auto air-right">
+        <li *ngIf="!isLoggedIn()" class="nav-item">
+          <a class="nav-link air-link" routerLink="/login" (click)="closeNav()">Login</a>
+        </li>
+        <li *ngIf="!isLoggedIn()" class="nav-item">
+          <a class="nav-link air-link" routerLink="/register" (click)="closeNav()">Register</a>
+        </li>
+
+        <li *ngIf="isLoggedIn()" class="nav-item d-flex align-items-center">
+          <span class="navbar-text me-2 air-user">Hi, {{ role() || 'User' }}</span>
+        </li>
+        <li *ngIf="isLoggedIn()" class="nav-item">
+          <button type="button" class="btn btn-sm btn-outline-light air-logout" (click)="closeNav(); logout()">Logout</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container my-4">
+  <router-outlet />
+</main>
+
+<footer class="bg-light border-top py-3 mt-auto">
+  <div class="container text-center text-muted">
+    © {{year}} RentAPlace. All rights reserved.
+  </div>
+</footer>

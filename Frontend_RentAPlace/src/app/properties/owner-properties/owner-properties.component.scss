@@ -1,0 +1,74 @@
+
+.owner-props .table td,
+.owner-props .table th {
+  vertical-align: middle;
+}
+
+
+.owner-props .images-cell .thumbs-wrap { gap: 8px; }
+.owner-props .images-cell .thumb {
+  position: relative;
+  width: 96px;
+  height: 72px;
+  margin: 0 8px 8px 0;
+  flex: 0 0 auto;
+}
+.owner-props .images-cell .thumb-img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 4px rgba(0,0,0,.06);
+}
+.owner-props .images-cell .thumb-del {
+  position: absolute;
+  top: -6px; right: -6px;
+  width: 20px; height: 20px; line-height: 18px;
+  border-radius: 50%; border: 1px solid #d1d5db; padding: 0;
+}
+
+/* -------------------- Phones / narrow screens -------------------- */
+@media (max-width: 575.98px) {
+  
+  .owner-props .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 10px;
+  }
+
+  .owner-props .air-table { min-width: 680px; }
+
+
+  .owner-props .table td,
+  .owner-props .table th {
+    padding: .35rem .5rem;
+    font-size: .875rem;
+    white-space: nowrap;
+  }
+  .owner-props .table .form-control.form-control-sm,
+  .owner-props .table .form-select.form-select-sm {
+    height: 30px;
+    font-size: .84rem;
+    padding: 0 .5rem;
+    min-width: 64px; 
+  }
+
+
+  .owner-props .air-table thead th:nth-child(6),
+  .owner-props .air-table tbody td:nth-child(6) {
+    display: none;
+  }
+
+
+  .owner-props .ms-auto.btn-group .btn { padding: 6px 10px; }
+}
+
+/* Ultra-narrow devices: hide Owner column too (keeping Title/Location/Type/Price) */
+@media (max-width: 359.98px) {
+  .owner-props .air-table thead th:nth-child(5),
+  .owner-props .air-table tbody td:nth-child(5) {
+    display: none;
+  }
+}

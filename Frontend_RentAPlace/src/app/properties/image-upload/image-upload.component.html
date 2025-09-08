@@ -1,0 +1,6 @@
+
+    <h3>Images</h3>
+    <input type="file" (change)="pick($event)" multiple id="image-upload-field-1" aria-label="File">
+    <button (click)="upload()" [disabled]="!files.length">Upload</button>
+    <p *ngIf="msg">{{ msg }}</p>
+  

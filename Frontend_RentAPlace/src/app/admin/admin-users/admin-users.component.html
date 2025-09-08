@@ -1,0 +1,33 @@
+
+    <h3 class="mb-3">Manage Users</h3>
+
+    <div *ngIf="err" class="alert alert-danger">{{ err }}</div>
+    <div *ngIf="ok" class="alert alert-success">{{ ok }}</div>
+
+    <div class="table-responsive">
+      <table class="table table-sm align-middle">
+        <thead>
+          <tr><th>Full name</th><th>Email</th><th>Role</th><th class="text-end">Actions</th></tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let u of users" [formGroup]="uForms[u.id]">
+            <td><input class="form-control form-control-sm" formControlName="fullName" placeholder="Enter Full name" id="admin-users-fullname-1" aria-label="Full name"></td>
+            <td><input class="form-control form-control-sm" type="email" formControlName="email" placeholder="Enter Email" id="admin-users-email-2" aria-label="Email"></td>
+            <td>
+              <select class="form-select form-select-sm" formControlName="role" id="admin-users-select-1" aria-label="Role">
+                <option value="Admin">Admin</option>
+                <option value="Owner">Owner</option>
+                <option value="Renter">Renter</option>
+              </select>
+            </td>
+            <td class="text-end">
+              <div class="btn-group">
+                <button class="btn btn-primary btn-sm" (click)="save(u.id)">Save</button>
+                <button class="btn btn-outline-danger btn-sm" (click)="remove(u.id)">Delete</button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  

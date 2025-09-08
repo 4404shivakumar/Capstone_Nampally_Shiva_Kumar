@@ -1,0 +1,45 @@
+<h3>Send a Message</h3>
+
+<form [formGroup]="f" (ngSubmit)="send()" class="row g-2 align-items-end" novalidate>
+  <div class="col-md-2">
+    <label class="form-label" for="compose-message-touserid-1">To User ID</label>
+    <input
+      id="compose-message-touserid-1"
+      type="number"
+      class="form-control"
+      formControlName="toUserId"
+      placeholder="Enter To user id"
+      aria-label="To user id"
+      min="1">
+  </div>
+
+  <div class="col-md-2">
+    <label class="form-label" for="compose-message-propertyid-2">Property ID</label>
+    <input
+      id="compose-message-propertyid-2"
+      type="number"
+      class="form-control"
+      formControlName="propertyId"
+      placeholder="Enter Property id"
+      aria-label="Property id"
+      min="1">
+  </div>
+
+  <div class="col">
+    <label class="form-label" for="compose-message-content-3">Message</label>
+    <input
+      id="compose-message-content-3"
+      type="text"
+      class="form-control"
+      formControlName="content"
+      placeholder="Type your message"
+      aria-label="Content">
+  </div>
+
+  <div class="col-auto">
+    <button class="btn btn-primary" [disabled]="f.invalid || loading">Send</button>
+  </div>
+</form>
+
+<div *ngIf="ok" class="text-success mt-2">Message sent!</div>
+<div *ngIf="err" class="text-danger mt-2">{{ err }}</div>

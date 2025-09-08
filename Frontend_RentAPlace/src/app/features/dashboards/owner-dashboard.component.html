@@ -1,0 +1,181 @@
+<div class="container py-3">
+  <h2 class="mb-4">Owner Dashboard</h2>
+
+  <!-- Top summary tiles -->
+  <div class="row g-3 mb-4">
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <div class="text-muted small">My properties</div>
+          <div class="display-6">{{ myProps.length || 0 }}</div>
+          <a class="btn btn-sm btn-outline-primary mt-2" routerLink="/owner/properties">Manage</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <div class="text-muted small">Pending reservations</div>
+          <div class="display-6">{{ pendingCount || 0 }}</div>
+          <a class="btn btn-sm btn-outline-primary mt-2" routerLink="/reservations/owner">Review</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- My properties list -->
+  <div class="card mb-4">
+    <div class="card-header fw-semibold">My properties</div>
+    <div class="card-body p-0">
+      <ng-container *ngIf="myProps?.length; else noProps">
+        <div class="list-group list-group-flush">
+          <button
+            type="button"
+            class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
+            *ngFor="let p of myProps; trackBy: trackById"
+            (click)="openProperty(p)"
+            aria-label="Open {{ p.title }} details"
+          >
+            <div>
+              <div class="fw-semibold text-truncate">{{ p.title }}</div>
+              <div class="small text-muted text-truncate">{{ p.location }} • {{ p.type }}</div>
+            </div>
+            <div class="text-end">
+              <div class="fw-semibold">
+                {{ p.pricePerNight | currency:'INR':'symbol':'1.0-0' }}/night
+              </div>
+              <div class="small text-muted">
+                ★ {{ (avgRating[p.id] || 0) | number:'1.1-1' }}
+              </div>
+            </div>
+          </button>
+        </div>
+      </ng-container>
+      <ng-template #noProps>
+        <div class="p-3 text-muted">No properties yet.</div>
+      </ng-template>
+    </div>
+    <div class="card-footer bg-transparent">
+      <a class="btn btn-outline-primary" routerLink="/owner/properties">Manage My Properties</a>
+    </div>
+  </div>
+</div>
+
+<!-- Quick view overlay -->
+<div class="overlay" *ngIf="active" (click)="close()">
+  <div
+    class="sheet"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Property quick view"
+    (click)="$event.stopPropagation()"
+  >
+    <div class="sheet-header">
+      <div class="title">
+        <h4 class="mb-1 text-truncate">{{ active.title }}</h4>
+        <div class="text-muted text-truncate">{{ active.location }} • {{ active.type }}</div>
+        <div class="mt-1 d-flex gap-2 flex-wrap">
+          <span class="badge bg-secondary">
+            {{ active.pricePerNight | currency:'INR':'symbol':'1.0-0' }}/night
+          </span>
+          <span class="badge bg-warning text-dark">
+            ★ {{ (avgRating[active.id] || 0) | number:'1.1-1' }}
+          </span>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-outline-secondary" routerLink="/owner/properties">Manage</a>
+        <button type="button" class="btn-close ms-2" aria-label="Close" (click)="close()"></button>
+      </div>
+    </div>
+
+    <hr class="my-2" />
+
+    <!-- Hero -->
+    <div class="hero mt-3" *ngIf="images?.length">
+      <img
+  [src]="images[heroIndex]"
+  alt="{{ (active.title || 'Property') }} photo {{ heroIndex + 1 }}"
+  title="{{ (active.title || 'Property') }} photo {{ heroIndex + 1 }}"
+/>
+      <div class="hero-actions">
+        <button
+          type="button"
+          class="btn btn-sm btn-outline-danger"
+          (click)="deleteImage(active.id, images[heroIndex])"
+          aria-label="Delete current image"
+        >
+          Delete this image
+        </button>
+      </div>
+    </div>
+
+    <!-- Thumbnails -->
+    <div class="thumbs" *ngIf="images.length > 1">
+      <div
+        class="thumb"
+        *ngFor="let img of images; let i = index; trackBy: trackBySrc"
+        [class.thumb-selected]="i === heroIndex"
+      >
+        <button
+  type="button"
+  class="thumb-btn"
+  (click)="heroIndex = i"
+  aria-label="Show image {{ i + 1 }}"
+  title="Show image {{ i + 1 }}"
+>
+  <span class="visually-hidden">Show image {{ i + 1 }}</span>
+  <img
+  [src]="img"
+  alt="Thumbnail {{ i + 1 }} of {{ active.title || 'property' }}"
+  title="Thumbnail {{ i + 1 }} of {{ active.title || 'property' }}"
+/>
+
+</button>
+
+        <!-- Dedicated delete control (prevents accidental delete) -->
+        <button
+          type="button"
+          class="thumb-del btn btn-sm btn-light"
+          (click)="deleteImage(active.id, img); $event.stopPropagation()"
+          aria-label="Delete this image"
+          title="Delete"
+        >
+          X
+        </button>
+      </div>
+    </div>
+
+    <div class="row g-3 mt-3">
+      <div class="col-md-7">
+        <h6>Description</h6>
+        <p class="mb-2">{{ active.description || '—' }}</p>
+
+        <h6>Features</h6>
+        <div class="d-flex flex-wrap gap-2">
+          <span
+            class="badge rounded-pill bg-light text-dark border"
+            *ngFor="let f of activeFeatureChips; trackBy: trackByChip"
+            >{{ f }}</span
+          >
+          <span *ngIf="!activeFeatureChips?.length" class="text-muted">—</span>
+        </div>
+      </div>
+
+      <div class="col-md-5">
+        <h6 class="d-flex justify-content-between">
+          <span>Recent reviews</span>
+          <small class="text-muted">({{ reviews.length || 0 }})</small>
+        </h6>
+        <div *ngIf="!reviews?.length" class="text-muted">No reviews yet.</div>
+        <div *ngFor="let r of (reviews || []) | slice:0:4" class="mb-2">
+          <div class="small">
+            <b>★ {{ r.rating }}</b>
+            <span class="text-muted ms-1">{{ r.comment || '—' }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
